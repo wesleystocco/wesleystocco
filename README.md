@@ -1,106 +1,34 @@
-
 <div align="center">
+  <img src="https://github.com/wesleystocco.png" width="120" alt="Foto de perfil de Wesley Stocco" />
+  <h1>Wesley Stocco</h1>
+  <p><strong>Desenvolvimento de Software · Web · SaaS · Inteligência Artificial</strong></p>
+  <p>
+    Transformo ideias em aplicações e produtos digitais, unindo desenvolvimento web,
+    integrações e soluções práticas com tecnologia.
+  </p>
+  <p>
+    <a href="https://www.linkedin.com/in/wesley-stocco-0929371b9/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+    <a href="https://github.com/wesleystocco"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
+    <a href="https://fluencyos-curso-seven.vercel.app/"><img src="https://img.shields.io/badge/FluencyOS-38B2AC?style=for-the-badge&logo=vercel&logoColor=white" alt="FluencyOS" /></a>
+    <a href="https://sekkolab-ia.vercel.app/"><img src="https://img.shields.io/badge/SekkoLab%20IA-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" alt="SekkoLab IA" /></a>
+  </p>
+</div>Sobre
+Sou estudante de Análise e Desenvolvimento de Sistemas e desenvolvedor interessado em criar aplicações úteis, bem estruturadas e com boa experiência de uso. Tenho explorado principalmente o desenvolvimento web, produtos SaaS, integração de APIs e recursos de inteligência artificial.
 
-<div align="center">
-  <a href="https://github.com/wesleystocco">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=24&pause=1500&color=38B2AC&center=true&vCenter=true&width=400&lines=Made+in+Heaven" alt="Typing SVG" />
-  </a>
+Gosto de participar do processo completo: entender o problema, estruturar a solução, desenvolver, testar e evoluir o produto a partir do que funciona na prática.
+Tecnologias
+As tecnologias abaixo são identificadas automaticamente a partir dos meus repositórios públicos. A lista é atualizada pelo GitHub Actions, sem precisar editar este README quando a composição dos projetos mudar.
+<!-- AUTO-TECH-START -->
 
-  <br><br>
+Aguardando a primeira sincronização automática dos repositórios.
+<!-- AUTO-TECH-END -->Projetos
+Os projetos públicos são carregados automaticamente a partir da API do GitHub. A descrição, linguagem principal, data da última atualização e link de demonstração (quando cadastrado no campo Website do repositório) são sincronizados periodicamente.
+<!-- AUTO-PROJECTS-START -->
 
-  <a href="https://www.linkedin.com/in/wesley-stocco-0929371b9/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  &nbsp;
-  <a href="https://fluencyos-curso-seven.vercel.app/" target="_blank">
-    <img src="https://img.shields.io/badge/FluencyOS-38B2AC?style=for-the-badge&logo=vercel&logoColor=white" />
-  </a>
-  &nbsp;
-  <a href="https://sekkolab-ia.vercel.app/" target="_blank">
-    <img src="https://img.shields.io/badge/SekkoLab%20IA-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" />
-  </a>
-
-</div>
-
----
-
-<div align="center">
-  <table>
-    <tr>
-      <td width="60%" valign="top">
-        <h3>⚡ Sobre Mim</h3>
-        <p>
-          Cursando o 4º semestre de <b>Análise e Desenvolvimento de Sistemas</b>, especializado no desenvolvimento de aplicações <b>SaaS de alta performance</b>. Combino arquitetura de código limpo com automação de <b>Agentes de IA (LLMs)</b> para criar produtos que escalam.
-        </p>
-        <ul>
-          <li>🏗️ Arquitetura <b>Next.js App Router</b>, Server Actions e Middleware</li>
-          <li>🤖 Integração de <b>LLMs via OpenAI / Groq APIs</b></li>
-          <li>⚡ Otimização de <b>Core Web Vitals</b>, SEO e Performance</li>
-          <li>🚀 Deploy com <b>Vercel Edge Functions</b> e CI/CD via Git</li>
-        </ul>
-      </td>
-      <td width="40%" align="center" valign="middle">
-        <img src="https://github.com/wesleystocco/wesleystocco/blob/main/fotoperfil%20(1).jfif?raw=true" width="165" style="border-radius: 50%; border: 4px solid #38B2AC;" alt="Wesley Stocco" />
-      </td>
-    </tr>
-  </table>
-</div>
-
----
-
-<h3 align="center">🛠️ Dashboard de Tecnologias</h3>
-
-<p align="center"><b>Linguagens & Frameworks</b></p>
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,astro,html,css,tailwind&theme=dark&perline=8" />
-</div>
-
-<br>
-
-<p align="center"><b>Ferramentas & Infraestrutura</b></p>
-<div align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,vercel,figma,supabase,prisma,postman&theme=dark&perline=8" />
-</div>
-
----
-
-<h3 align="center">📊 Atividade de Desenvolvimento</h3>
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=wesleystocco&theme=dark&hide_border=false&border=38B2AC&background=0D1117&ring=38B2AC&fire=38B2AC&currStreakLabel=38B2AC&border_radius=10" height="170" alt="GitHub Streak" />
-</div>
-
-<br>
-
-
-
----
-
-<h3 align="center">🚀 Projetos em Destaque</h3>
-
-<div align="center">
-  <table>
-    <tr>
-      <td align="center" width="50%">
-        <h4>🎓 FluencyOS</h4>
-        <p>Plataforma de aprendizado com mentores de IA, gamificação e trilhas interativas.</p>
-        <a href="https://fluencyos-curso-seven.vercel.app/" target="_blank">
-          <img src="https://img.shields.io/badge/Live%20Demo-38B2AC?style=for-the-badge&logo=vercel&logoColor=white" />
-        </a>
-      </td>
-      <td align="center" width="50%">
-        <h4>🤖 SekkoLab IA</h4>
-        <p>Portal com biblioteca de +200 ferramentas de IA, blog e SEO avançado.</p>
-        <a href="https://sekkolab-ia.vercel.app/" target="_blank">
-          <img src="https://img.shields.io/badge/Live%20Demo-7C3AED?style=for-the-badge&logo=vercel&logoColor=white" />
-        </a>
-      </td>
-    </tr>
-  </table>
-</div>
-
----
-
-<div align="center">
-  <i>"Transformando lógica complexa em experiências SaaS intuitivas e impulsionadas por IA."</i>
+Aguardando a primeira sincronização automática dos repositórios.
+<!-- AUTO-PROJECTS-END -->Atividade no GitHub
+<!-- AUTO-STATS-START -->
+Aguardando a primeira sincronização automática dos repositórios.
+<!-- AUTO-STATS-END --><div align="center">
+  <sub>Construindo, aprendendo e evoluindo um projeto de cada vez.</sub>
 </div>
