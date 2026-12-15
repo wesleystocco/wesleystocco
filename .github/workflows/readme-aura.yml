@@ -1,0 +1,41 @@
+name: Refresh profile README
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - 'readme.source.md'
+      - 'scripts/sync-profile.mjs'
+      - '.github/workflows/readme-aura.yml'
+  schedule:
+    - cron: '0 8 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout profile repository
+        uses: actions/checkout@v4
+      - name: Set up Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Synchronize repositories, technologies and statistics
+        run: node scripts/sync-profile.mjs
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_USERNAME: wesleystocco
+      - name: Render README with readme-aura
+        uses: collectioneur/readme-aura@main
+        with:
+          source: readme.source.md
+          output: README.md
+          assets_dir: .github/assets
+          github_user: wesleystocco
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          auto_commit: 'true'
+          commit_message: 'chore: refresh profile README automatically'
