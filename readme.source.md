@@ -21,16 +21,16 @@
 ```
 
 ```aura width=142 height=42 link="https://github.com/wesleystocco" inline align=center
-<SocialMediaButton text="GITHUB" backgroundColor="#161B22" textColor="#F0F6FC" borderColor="#30363D" width={142} height={42} fontSize={12} />
+<SocialMediaButton icon="https://cdn.simpleicons.org/github/F0F6FC" text="GITHUB" backgroundColor="#161B22" textColor="#F0F6FC" borderColor="#30363D" width={142} height={42} fontSize={12} />
 ```
 ```aura width=142 height=42 link="https://www.linkedin.com/in/wesley-stocco-0929371b9/" inline align=center
-<SocialMediaButton text="LINKEDIN" backgroundColor="#0A66C2" textColor="#FFFFFF" borderColor="#0A66C2" width={142} height={42} fontSize={12} />
+<SocialMediaButton icon="https://cdn.simpleicons.org/linkedin/FFFFFF" text="LINKEDIN" backgroundColor="#0A66C2" textColor="#FFFFFF" borderColor="#0A66C2" width={142} height={42} fontSize={12} />
 ```
 ```aura width=142 height=42 link="https://fluencyos-curso-seven.vercel.app/" inline align=center
-<SocialMediaButton text="FLUENCYOS" backgroundColor="#176E6B" textColor="#FFFFFF" borderColor="#176E6B" width={142} height={42} fontSize={12} />
+<SocialMediaButton icon="https://cdn.simpleicons.org/vercel/FFFFFF" text="FLUENCYOS" backgroundColor="#176E6B" textColor="#FFFFFF" borderColor="#176E6B" width={142} height={42} fontSize={12} />
 ```
 ```aura width=142 height=42 link="https://sekkolab-ia.vercel.app/" inline align=center
-<SocialMediaButton text="SEKKOLAB IA" backgroundColor="#5B35A8" textColor="#FFFFFF" borderColor="#5B35A8" width={142} height={42} fontSize={12} />
+<SocialMediaButton icon="https://cdn.simpleicons.org/openai/FFFFFF" text="SEKKOLAB IA" backgroundColor="#5B35A8" textColor="#FFFFFF" borderColor="#5B35A8" width={142} height={42} fontSize={12} />
 ```
 
 </div>
