@@ -26,12 +26,6 @@
 ```aura width=142 height=42 link="https://www.linkedin.com/in/wesley-stocco-0929371b9/" inline align=center
 <SocialMediaButton icon="https://cdn.simpleicons.org/linkedin/FFFFFF" text="LINKEDIN" backgroundColor="#0A66C2" textColor="#FFFFFF" borderColor="#0A66C2" width={142} height={42} fontSize={12} />
 ```
-```aura width=142 height=42 link="https://fluencyos-curso-seven.vercel.app/" inline align=center
-<SocialMediaButton icon="https://cdn.simpleicons.org/vercel/FFFFFF" text="FLUENCYOS" backgroundColor="#176E6B" textColor="#FFFFFF" borderColor="#176E6B" width={142} height={42} fontSize={12} />
-```
-```aura width=142 height=42 link="https://sekkolab-ia.vercel.app/" inline align=center
-<SocialMediaButton icon="https://cdn.simpleicons.org/openai/FFFFFF" text="SEKKOLAB IA" backgroundColor="#5B35A8" textColor="#FFFFFF" borderColor="#5B35A8" width={142} height={42} fontSize={12} />
-```
 
 </div>
 
@@ -50,14 +44,6 @@ As tecnologias abaixo são identificadas automaticamente a partir das linguagens
 <!-- AUTO-TECH-START -->
 <p align="center"><sub>As tecnologias serão sincronizadas automaticamente.</sub></p>
 <!-- AUTO-TECH-END -->
-
-## Projetos em destaque
-
-Os projetos públicos são sincronizados diretamente do GitHub. Descrições, linguagens, estrelas, datas de atualização e links de demonstração são atualizados automaticamente.
-
-<!-- AUTO-PROJECTS-START -->
-<p align="center"><sub>Os projetos serão sincronizados automaticamente.</sub></p>
-<!-- AUTO-PROJECTS-END -->
 
 ## GitHub em números
 

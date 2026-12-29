@@ -94,34 +94,6 @@ const sections = [
 ];
 if (extra.size) sections.push('<p align="center">' + [...extra].join(' ') + '</p>');
 
-const known = {
-  fluencyos: 'Plataforma de aprendizado com mentores de IA, gamificação e trilhas interativas.',
-  sekkolabia: 'Portal de descoberta de ferramentas de inteligência artificial e recursos digitais.',
-  wesportifolio: 'Portfólio pessoal desenvolvido com Next.js, TypeScript e integração ao Supabase.',
-  nutritrack: 'Aplicação web com React, TypeScript, Vite, Supabase e recursos 3D.',
-  ritmoapp: 'Aplicativo de foco e estudos com IA, PWA e recursos personalizados.',
-  nenboard: 'SaaS para gestão de projetos e acompanhamento de metas e OKRs.',
-};
-const top = data.slice(0, 8).map(({ repo }) => {
-  const name = repo.name.toLowerCase();
-  const description = repo.description || known[name] || 'Explore o repositório para conhecer a proposta e as tecnologias utilizadas.';
-  const demo = repo.homepage || (name === 'fluencyos' ? 'https://fluencyos-curso-seven.vercel.app/' : name === 'sekkolabia' ? 'https://sekkolab-ia.vercel.app/' : '');
-  return { name: repo.name, url: repo.html_url, demo, description, language: repo.language || 'Projeto', stars: repo.stargazers_count || 0, updated: new Intl.DateTimeFormat('pt-BR', { day: '2-digit', month: 'short', year: 'numeric', timeZone: 'UTC' }).format(new Date(repo.updated_at)) };
-});
-
-const projectCells = top.map((p) =>
-  '<td width="50%" valign="top" style="padding:14px;border:1px solid #30363d;border-radius:8px;background:#0d1117">' +
-  '<strong><a href="' + p.url + '">' + p.name + '</a></strong><br/>' +
-  '<sub>' + p.description + '</sub><br/>' +
-  '<sub>' + p.language + ' &nbsp; · &nbsp; ★ ' + p.stars + ' &nbsp; · &nbsp; ' + p.updated + '</sub><br/>' +
-  (p.demo ? '<a href="' + p.demo + '"><sub>Live demo ↗</sub></a>' : '') +
-  '</td>'
-);
-const projectRows = [];
-for (let index = 0; index < projectCells.length; index += 2) {
-  projectRows.push('<tr>' + projectCells[index] + (projectCells[index + 1] || '<td width="50%"></td>') + '</tr>');
-}
-const projectCards = projectRows.join('\n');
 const stars = data.reduce((sum, x) => sum + (x.repo.stargazers_count || 0), 0);
 const langCount = new Set(data.flatMap((x) => Object.keys(x.languages))).size;
 const stats = '<p align="center">' +
@@ -134,7 +106,6 @@ const stats = '<p align="center">' +
 const fs = await import('node:fs/promises');
 let markdown = await fs.readFile('readme.source.md', 'utf8');
 markdown = replace(markdown, '<!-- AUTO-TECH-START -->', '<!-- AUTO-TECH-END -->', sections.filter(Boolean).join('\n'));
-markdown = replace(markdown, '<!-- AUTO-PROJECTS-START -->', '<!-- AUTO-PROJECTS-END -->', '<table width="100%" cellpadding="8"><tbody>' + projectCards + '</tbody></table>');
 markdown = replace(markdown, '<!-- AUTO-STATS-START -->', '<!-- AUTO-STATS-END -->', stats);
 await fs.writeFile('readme.source.md', markdown);
-console.log('Sincronizado: ' + top.length + ' projetos; ' + langCount + ' linguagens; ' + frameworks.size + ' ferramentas.');
+console.log('Sincronizado: ' + data.length + ' projetos; ' + langCount + ' linguagens; ' + frameworks.size + ' ferramentas.');
